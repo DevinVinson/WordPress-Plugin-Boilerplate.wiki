@@ -16,12 +16,12 @@ Let's start!
     $ mv WordPress-Plugin-Boilerplate my-plugin
     $ rm -rf my-plugin/.git
 
-Now we need a name for our plugin, in this example, I'll name it `my-plugin`, the idea is to easily replace `plugin-name` everywhere inside the plugin repo
+Now we need a name for our plugin, in this example, I'll name it `my-plugin`, the idea is to easily replace `plugin-name` everywhere inside the plugin repo.
 
     $ cd ~/workspace/my-wordpress/wp-content/plugins
     $ ln -s ~/workspace/my-plugin/plugin-name/trunk my-plugin
 
-Let's now, let's update the plugin name
+Let's now, let's update the plugin name:
 
     $ cd my-plugin
     # Update file names
@@ -31,7 +31,7 @@ Let's now, let's update the plugin name
     $ find . -name "*.php" -exec sed -i 's/plugin-name/my-plugin/g' {} \;
     $ find . -name "*.php" -exec sed -i 's/Plugin_Name/My_Plugin/g' {} \;
 
-And that's it! Now we set up our git repo and we're done
+And that's it! Now we set up our git repo and we're done.
 
     $ git init
     $ git add --all
