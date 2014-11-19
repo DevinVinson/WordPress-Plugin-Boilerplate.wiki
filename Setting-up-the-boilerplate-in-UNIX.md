@@ -3,10 +3,11 @@ Setting up the boilerplate for the first time might take a while, here are the s
 We'll do the following things:
 
  * Clone the repository
- * Rename it and remove the git repository (later we créate our own repo)
+ * Rename it and remove the git repository
  * Create a soft link to our plugin `trunk` folder
  * Rename all files
  * Replace most of the "Plugin Name" occurrences inside our plugin files
+ * Create a new clean git repository for our plugin
 
 Let's start!
 
