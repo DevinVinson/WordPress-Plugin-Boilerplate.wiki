@@ -38,18 +38,3 @@ And that's it! Now we set up our git repo and we're done.
     $ git commit -m "Initial commit"
 
 Note that there are still some function names and comments that you'll want to manually update, but at least this takes care of the biggest burden.
-
-## Hotfix for path issues
-I'm not sure if it's just me, but I had an issue in the main plugin file where the some includes lacked a directory separator and I was geting a "file not found" error, to fix this I just edited the following lines
-
-    require_once __DIR__ . 'includes/class-plugin-name-activator.php';
-    /* ... */
-    require_once __DIR__ . 'includes/class-plugin-name-deactivator.php';
-
-To
-
-    require_once __DIR__ . '/includes/class-plugin-name-activator.php';
-    /* ... */
-    require_once __DIR__ . '/includes/class-plugin-name-deactivator.php';
-
-And it works! Enjoy!
