@@ -2,3 +2,4 @@
 * https://github.com/OpenRange/add-plugins-link-to-toolbar
 * https://wordpress.org/plugins/beautiful-taxonomy-filters/
 * https://www.wphuman.com/products/sunny/
+* https://github.com/slushman/now-hiring
