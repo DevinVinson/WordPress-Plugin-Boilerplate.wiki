@@ -3,3 +3,4 @@
 * https://wordpress.org/plugins/beautiful-taxonomy-filters/
 * https://www.wphuman.com/products/sunny/
 * https://github.com/slushman/now-hiring
+* https://wordpress.org/plugins/swifty-bar/
