@@ -1,4 +1,4 @@
-Setting up the boilerplate for the first time might take a while, here are the steps I used in order to get it up and running in a repeatable and generic manner using the UNIX terminal, should work in most Linux distros as well as OSX. I'll asume you work in `~/workspace` but you __must__ replace this part with your actual workplace.
+Setting up the boilerplate for the first time might take a while, here are the steps I used in order to get it up and running in a repeatable and generic manner using the UNIX terminal, should work in most Linux distros as well as OSX. I'll assume you work in `~/workspace` but you __must__ replace this part with your actual workplace.
 
 We'll do the following things:
 
