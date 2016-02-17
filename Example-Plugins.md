@@ -5,3 +5,5 @@
 * https://github.com/slushman/now-hiring
 * https://wordpress.org/plugins/swifty-bar/
 * https://github.com/DevinVinson/dadmin
+* http://devinvinson.com/simple-login-style-plugin/
+* https://wordpress.org/plugins/greenhouse-job-board/
