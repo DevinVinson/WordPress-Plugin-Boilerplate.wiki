@@ -6,3 +6,4 @@
 * https://github.com/DevinVinson/dadmin
 * http://devinvinson.com/simple-login-style-plugin/
 * https://wordpress.org/plugins/greenhouse-job-board/
+* https://github.com/ogulcan/filter-wp-api/
