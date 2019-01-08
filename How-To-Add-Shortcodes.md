@@ -26,7 +26,8 @@ public function __construct() {
 }
 ```
 to this
-```
+
+```php
 /**
 * Initialize the collections used to maintain the actions and filters.
 *
