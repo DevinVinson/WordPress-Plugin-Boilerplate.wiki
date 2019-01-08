@@ -3,7 +3,7 @@
 Go to `wp-content/plugins/plugin-name/public/class-plugin-name-public.php`
 
 and add your shortcode name.
-```
+```php
 public function paynamics_donation_func( $atts ){ 
 
 // your Code here..
@@ -12,7 +12,7 @@ public function paynamics_donation_func( $atts ){
 
 nex open `wp-content/plugins/plugin-name/public/class-plugin-name-loader.php` and find the `public function __construct()` and add this code `$this->shortcodes = array();`. so from this
 
-```
+```php
 /**
 * Initialize the collections used to maintain the actions and filters.
 *
@@ -44,7 +44,7 @@ then find `public function run()`  and add this at the bottom ` foreach ( $this-
             add_shortcode(  $hook['hook'], array( $hook['component'], $hook['callback'] ));
         }` so this will be look like this
 
-```
+```php
 /**
 	 * Register the filters and actions with WordPress.
 	 *
@@ -70,7 +70,7 @@ then find `public function run()`  and add this at the bottom ` foreach ( $this-
 
 Still, at `class-plugin-name-loader.php` add this code at the bottom.
 
-```
+```php
 /**
      * Add a new shortcode to the collection to be registered with WordPress
      *
