@@ -1,5 +1,3 @@
-# How To Add Shortcodes.
-
 Go to `wp-content/plugins/plugin-name/public/class-plugin-name-public.php`
 
 and add your shortcode name.
