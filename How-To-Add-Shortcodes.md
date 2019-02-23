@@ -31,6 +31,8 @@ to this
 *
 * @since    1.0.0
 */
+protected $shortcodes;
+
 public function __construct() {
 
 	$this->actions = array();
