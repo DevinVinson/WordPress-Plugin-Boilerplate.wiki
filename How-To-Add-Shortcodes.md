@@ -84,7 +84,7 @@ Still, at `class-plugin-name-loader.php` add this code at the bottom.
         $this->shortcodes = $this->add( $this->shortcodes, $tag, $component, $callback, $priority, $accepted_args );
     }
 ```
-Finally, you need to add a line to includes/class-plugin-name.php, in function define_public_hooks()
+Finally, you need to add a line to `includes/class-plugin-name.php`, in function `define_public_hooks()`
 ```php
 $this->loader->add_shortcode( 'your-shortcode-name', $plugin_public, 'your_shortcode_func' );
 ```
