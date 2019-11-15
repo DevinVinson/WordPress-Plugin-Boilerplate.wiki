@@ -8,7 +8,7 @@ public function paynamics_donation_func( $atts ){
 }
 ```
 
-next open `wp-content/plugins/plugin-name/public/class-plugin-name-loader.php` and find the `public function __construct()` and add this code `$this->shortcodes = array();`. so from this
+next open `wp-content/plugins/plugin-name/includes/class-plugin-name-loader.php` and find the `public function __construct()` and add this code `$this->shortcodes = array();`. so from this
 
 ```php
 /**
